@@ -1,0 +1,264 @@
+/* =========================
+   DARK BLUE MINIMAL PORTFOLIO
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #CCD0CF;
+    color: #06141B;
+    font-family: Georgia, "Times New Roman", serif;
+    text-align: center;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   NAVBAR
+   ========================= */
+
+nav {
+    background-color: #06141B;
+    padding: 22px 0;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 28px;
+}
+
+nav a {
+    color: #CCD0CF;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #9BA8AB;
+}
+
+
+/* =========================
+   MAIN HEADING
+   ========================= */
+
+h1 {
+    color: #06141B;
+    font-size: 60px;
+    font-weight: normal;
+    font-style: italic;
+    margin-top: 65px;
+    letter-spacing: 1px;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 2px;
+    background-color: #4A5C6A;
+    margin: 20px auto;
+}
+
+
+/* =========================
+   PROFILE IMAGE
+   ========================= */
+
+img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 25px;
+
+    border: 2px solid #253745;
+    padding: 6px;
+
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.03);
+}
+
+
+/* =========================
+   PARAGRAPH
+   ========================= */
+
+p {
+    width: 65%;
+    margin: 30px auto;
+    color: #253745;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   BUTTON
+   ========================= */
+
+button {
+    background-color: #11212D;
+    color: #CCD0CF;
+
+    border: 2px solid #11212D;
+
+    padding: 14px 35px;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #4A5C6A;
+    border-color: #4A5C6A;
+    color: #FFFFFF;
+}
+
+
+/* =========================
+   SECTIONS
+   ========================= */
+
+section {
+    padding: 80px 20px;
+}
+
+section:nth-child(even) {
+    background-color: #9BA8AB;
+}
+
+
+/* =========================
+   SECTION HEADING
+   ========================= */
+
+h2 {
+    color: #06141B;
+    font-size: 42px;
+    font-weight: normal;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   CARDS
+   ========================= */
+
+.card {
+    background-color: #CCD0CF;
+    width: 280px;
+    padding: 30px;
+
+    margin: 20px;
+    display: inline-block;
+
+    border: 1px solid #9BA8AB;
+
+    vertical-align: top;
+
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #253745;
+}
+
+
+/* =========================
+   CARD HEADING
+   ========================= */
+
+.card h3 {
+    color: #11212D;
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    background-color: #06141B;
+    color: #9BA8AB;
+
+    padding: 30px;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+   ========================= */
+
+@media (max-width: 768px) {
+
+    nav li {
+        margin: 0 10px;
+    }
+
+    nav a {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    img {
+        width: 210px;
+        height: 210px;
+    }
+
+    p {
+        width: 85%;
+        font-size: 16px;
+    }
+
+    h2 {
+        font-size: 34px;
+    }
+
+    .card {
+        width: 85%;
+        margin: 15px auto;
+    }
+}
